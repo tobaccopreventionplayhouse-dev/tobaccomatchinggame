@@ -56,9 +56,8 @@ h1 {
 }
  .reveal-art {
    position:absolute; z-index:0; display:block;
-   width:min(512px, 92%); height:auto; max-height:220px;
-   left:50%; top:50%; transform:translate(-50%,-50%);
-   object-fit:contain; object-position:center;
+   inset:0; width:100%; height:100%; max-width:none; max-height:none;
+   transform:none; object-fit:cover; object-position:center;
 }
 .image-credit { margin:8px 2px 0; text-align:right; font:600 .82rem Arial,sans-serif; color:#40596b; }
 .image-credit a { color:#145b83; text-decoration:underline; }
@@ -179,7 +178,7 @@ h1 {
   <p class="hint">Tip: The number is just the cover. Click a piece to reveal its tobacco-related wording.</p>
   <section class="purpose">
     <h2>🎯 Purpose of the Game</h2>
-    <p>Match and associate the terms and explanations to review tobacco facts and tobacco prevention information.</p>
+    <p>Match and associate the terms and explanations to review tobacco-related facts and tobacco prevention information.</p>
   </section>
 </main>
 
